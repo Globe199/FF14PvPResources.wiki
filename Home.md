@@ -1,1 +1,1 @@
-Welcome to the FF14PvPResources wiki!
+# FFXIV PvP Resources (Coming soon!)
