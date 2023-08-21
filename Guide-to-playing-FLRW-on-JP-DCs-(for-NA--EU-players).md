@@ -6,3 +6,12 @@
 
 ## Where should I make a character?
 
+## When can I play?
+
+## Frontline-specific info
+
+## Rival Wings-specific info
+
+## Useful macros
+
+## Misc. info
